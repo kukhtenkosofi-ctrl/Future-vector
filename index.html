@@ -1,0 +1,440 @@
+
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Вектор будущего — макет</title>
+  <!-- Tailwind via CDN for quick prototype (for production, build with Tailwind) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root{
+      --brand-blue:#0b63d4;
+      --brand-orange:#ff7a18;
+    }
+    /* small visual polish */
+    .vf-logo { background: linear-gradient(135deg,var(--brand-blue),var(--brand-orange)); }
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-900 antialiased">
+  <header class="bg-white shadow sticky top-0 z-40">
+    <div class="max-w-6xl mx-auto px-4 py-4 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <div class="w-11 h-11 rounded-md vf-logo text-white flex items-center justify-center font-bold">VF</div>
+        <div>
+          <div class="text-lg font-semibold">Вектор будущего</div>
+          <div class="text-xs text-gray-500">Инновации. Открытость. Социальная ответственность.</div>
+        </div>
+      </div>
+
+      <nav class="hidden md:flex gap-6 items-center text-sm">
+        <a href="#mission" class="hover:text-blue-600">О партии</a>
+        <a href="#program" class="hover:text-blue-600">Программа</a>
+        <a href="#news" class="hover:text-blue-600">Новости</a>
+        <a href="#interactive" class="hover:text-blue-600">Интерактив</a>
+        <a href="#regions" class="hover:text-blue-600">Региональные</a>
+        <a href="#support" class="bg-[--brand-blue] text-white px-4 py-2 rounded-md text-sm" href="#">Поддержать</a>
+      </nav>
+
+      <div class="md:hidden">
+        <button id="mobile-toggle" class="p-2 rounded-md bg-gray-100">Меню</button>
+      </div>
+    </div>
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-t">
+      <div class="px-4 py-3 flex flex-col gap-2">
+        <a href="#mission">О партии</a>
+        <a href="#program">Программа</a>
+        <a href="#news">Новости</a>
+        <a href="#interactive">Интерактив</a>
+        <a href="#regions">Региональные</a>
+        <a href="#support">Поддержать</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="max-w-6xl mx-auto px-4 py-12 flex flex-col lg:flex-row items-center gap-8">
+      <div class="lg:w-1/2">
+        <h1 class="text-3xl sm:text-4xl font-extrabold">Вектор будущего — вместе к переменам</h1>
+        <p class="mt-4 text-gray-700">Объединяем технологии, образование и социальную ответственность ради справедливого и устойчивого будущего.</p>
+        <div class="mt-6 flex gap-3">
+          <a href="#program" class="px-5 py-3 rounded-md bg-[--brand-blue] text-white font-medium">Узнать программу</a>
+          <a href="#interactive" class="px-5 py-3 rounded-md border border-gray-300">Принять участие</a>
+        </div>
+
+        <div class="mt-8 grid grid-cols-2 gap-4">
+          <div class="bg-white rounded-lg p-4 shadow">
+            <div class="text-lg font-bold">12K+</div>
+            <div class="text-sm text-gray-500">Подписчиков</div>
+          </div>
+          <div class="bg-white rounded-lg p-4 shadow">
+            <div class="text-lg font-bold">48</div>
+            <div class="text-sm text-gray-500">Региона</div>
+          </div>
+          <div class="bg-white rounded-lg p-4 shadow">
+            <div class="text-lg font-bold">320</div>
+            <div class="text-sm text-gray-500">Волонтеров</div>
+          </div>
+          <div class="bg-white rounded-lg p-4 shadow">
+            <div class="text-lg font-bold">24</div>
+            <div class="text-sm text-gray-500">Партнёрств</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="lg:w-1/2">
+        <div class="rounded-xl shadow p-6 bg-white">
+          <h3 class="text-lg font-semibold">Анонс ближайших событий</h3>
+          <ul class="mt-4 space-y-3">
+            <li class="flex justify-between items-start">
+              <div>
+                <div class="font-medium">Встреча с активом — Казань</div>
+                <div class="text-sm text-gray-500">15 декабря 2025 — Темы: региональные стартапы</div>
+              </div>
+              <a class="text-sm text-[--brand-blue] ml-4" href="#regions">Подробнее</a>
+            </li>
+            <li class="flex justify-between items-start">
+              <div>
+                <div class="font-medium">Открытый форум — Новосибирск</div>
+                <div class="text-sm text-gray-500">3 января 2026 — Технологии в образовании</div>
+              </div>
+              <a class="text-sm text-[--brand-blue] ml-4" href="#regions">Регистрация</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Mission -->
+    <section id="mission" class="max-w-6xl mx-auto px-4 py-12 grid lg:grid-cols-3 gap-8">
+      <div class="lg:col-span-2">
+        <h2 class="text-2xl font-semibold">О партии</h2>
+        <p class="mt-4 text-gray-700">Партия \"Вектор будущего\" объединяет граждан вокруг идей современной, технологичной и социально ориентированной политики. Мы делаем акцент на инновациях, образовании и устойчивом развитии — при этом сохраняем открытость и диалог с обществом.</p>
+
+        <div class="mt-6 grid sm:grid-cols-3 gap-4">
+          <div class="bg-white rounded-lg p-4 shadow">
+            <div class="font-semibold">Миссия</div>
+            <div class="text-sm text-gray-600 mt-2">Создать условия для устойчивого, технологичного и справедливого общества.</div>
+          </div>
+          <div class="bg-white rounded-lg p-4 shadow">
+            <div class="font-semibold">Ценности</div>
+            <div class="text-sm text-gray-600 mt-2">Открытость, инновации, равные возможности.</div>
+          </div>
+          <div class="bg-white rounded-lg p-4 shadow">
+            <div class="font-semibold">Подход</div>
+            <div class="text-sm text-gray-600 mt-2">Практические решения через образование, поддержку технологий и региональные инициативы.</div>
+          </div>
+        </div>
+      </div>
+
+      <aside class="bg-white rounded-xl p-6 shadow">
+        <h3 class="font-semibold">Наши приоритеты</h3>
+        <ul class="mt-4 space-y-2 text-sm text-gray-700">
+          <li>Инновации и цифровая экономика</li>
+          <li>Социальная справедливость и образование</li>
+          <li>Поддержка регионов и местных инициатив</li>
+        </ul>
+      </aside>
+    </section>
+
+    <!-- Program -->
+    <section id="program" class="bg-white py-12">
+      <div class="max-w-6xl mx-auto px-4">
+        <h2 class="text-2xl font-semibold">Программа</h2>
+        <p class="text-gray-600 mt-2">Инициативы по направлениям: инновации, социальная сфера, цифровизация, региональное развитие.</p>
+
+        <div class="mt-6 flex flex-col sm:flex-row gap-4">
+          <div class="flex sm:flex-col gap-2" id="program-tabs">
+            <button data-tab="innovation" class="px-4 py-2 rounded-md text-sm bg-[--brand-blue] text-white">Инновации</button>
+            <button data-tab="social" class="px-4 py-2 rounded-md text-sm bg-gray-100">Социальная сфера</button>
+            <button data-tab="digital" class="px-4 py-2 rounded-md text-sm bg-gray-100">Цифровизация</button>
+            <button data-tab="regions" class="px-4 py-2 rounded-md text-sm bg-gray-100">Региональное развитие</button>
+          </div>
+
+          <div class="flex-1 bg-gray-50 rounded-lg p-6" id="program-content">
+            <!-- Content injected by JS -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- News -->
+    <section id="news" class="max-w-6xl mx-auto px-4 py-12">
+      <h2 class="text-2xl font-semibold">Новости и аналитика</h2>
+      <div class="mt-6 grid md:grid-cols-3 gap-6">
+        <article class="rounded-lg bg-white p-5 shadow">
+          <h3 class="font-semibold">Запуск образовательной платформы для молодежи</h3>
+          <div class="text-xs text-gray-400 mt-1">2 ноября 2025</div>
+          <p class="mt-3 text-gray-600 text-sm">Онлайн-курсы и стажировки для студентов и молодых специалистов.</p>
+          <a class="mt-4 inline-block text-[--brand-blue] text-sm" href="#">Читать</a>
+        </article>
+        <article class="rounded-lg bg-white p-5 shadow">
+          <h3 class="font-semibold">Региональный форум: технологии в экономике</h3>
+          <div class="text-xs text-gray-400 mt-1">18 октября 2025</div>
+          <p class="mt-3 text-gray-600 text-sm">Серия встреч по развитию технопарков в регионах.</p>
+          <a class="mt-4 inline-block text-[--brand-blue] text-sm" href="#">Читать</a>
+        </article>
+        <article class="rounded-lg bg-white p-5 shadow">
+          <h3 class="font-semibold">Программа поддержки НКО принята</h3>
+          <div class="text-xs text-gray-400 mt-1">30 сентября 2025</div>
+          <p class="mt-3 text-gray-600 text-sm">Новые гранты и партнерства для социально ориентированных НКО.</p>
+          <a class="mt-4 inline-block text-[--brand-blue] text-sm" href="#">Читать</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- Interviews -->
+    <section id="interviews" class="bg-gray-50 py-12">
+      <div class="max-w-6xl mx-auto px-4">
+        <h2 class="text-2xl font-semibold">Интервью</h2>
+        <div class="mt-6 grid sm:grid-cols-2 gap-6">
+          <div class="bg-white rounded-lg p-5 shadow">
+            <div class="flex items-center gap-4">
+              <div class="w-12 h-12 rounded-full bg-blue-100 flex items-center justify-center font-medium">А</div>
+              <div>
+                <div class="font-semibold">Анна Петрова</div>
+                <div class="text-sm text-gray-500">Эксперт по образованию</div>
+              </div>
+            </div>
+            <div class="mt-4">
+              <div class="font-medium">Как адаптировать систему образования под потребности рынка</div>
+              <p class="text-sm text-gray-600 mt-2">Короткая выдержка из интервью, подчёркивающая ключевые мысли и рекомендуемые действия.</p>
+              <a class="text-[--brand-blue] mt-3 inline-block" href="#">Смотреть полностью</a>
+            </div>
+          </div>
+
+          <div class="bg-white rounded-lg p-5 shadow">
+            <div class="flex items-center gap-4">
+              <div class="w-12 h-12 rounded-full bg-blue-100 flex items-center justify-center font-medium">И</div>
+              <div>
+                <div class="font-semibold">Игорь Смирнов</div>
+                <div class="text-sm text-gray-500">Руководитель технопарка</div>
+              </div>
+            </div>
+            <div class="mt-4">
+              <div class="font-medium">Создание экосистемы для стартапов в регионе</div>
+              <p class="text-sm text-gray-600 mt-2">Короткая выдержка из интервью.</p>
+              <a class="text-[--brand-blue] mt-3 inline-block" href="#">Смотреть полностью</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive -->
+    <section id="interactive" class="max-w-6xl mx-auto px-4 py-12">
+      <h2 class="text-2xl font-semibold">Интерактив</h2>
+      <p class="text-gray-600 mt-2">Опросы, обсуждения и площадки для обратной связи — здесь граждане могут выразить мнение и повлиять на программу.</p>
+
+      <div class="mt-6 grid md:grid-cols-2 gap-6">
+        <div class="bg-white rounded-lg p-6 shadow">
+          <h3 class="font-semibold">Опрос месяца</h3>
+          <div id="poll-area" class="mt-4">
+            <p class="text-sm text-gray-700">На что, по-вашему, стоит сделать главный упор в следующем году?</p>
+            <div class="mt-3 space-y-2">
+              <button class="w-full text-left px-3 py-2 rounded-md border poll-option" data-value="education">Образование и переподготовка</button>
+              <button class="w-full text-left px-3 py-2 rounded-md border poll-option" data-value="startups">Поддержка стартапов</button>
+              <button class="w-full text-left px-3 py-2 rounded-md border poll-option" data-value="regions">Развитие региональной инфраструктуры</button>
+            </div>
+            <div class="mt-4 flex gap-3">
+              <button id="poll-submit" class="px-4 py-2 bg-[--brand-blue] text-white rounded-md">Отправить</button>
+              <button id="poll-clear" class="px-4 py-2 border rounded-md">Очистить</button>
+            </div>
+            <div id="poll-thanks" class="mt-4 text-sm text-gray-700 hidden">Спасибо! Ваше мнение учтено. Результаты будут опубликованы после обработки.</div>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-lg p-6 shadow">
+          <h3 class="font-semibold">Форум и обсуждения</h3>
+          <p class="mt-2 text-sm text-gray-600">Публичные обсуждения по текущим инициативам. Поддерживается интеграция с внешними решениями (Discourse, OpenForum и т.д.) для модерации и безопасности.</p>
+          <div class="mt-4">
+            <a class="text-[--brand-blue]" href="#">Перейти в обсуждения</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Regions -->
+    <section id="regions" class="bg-white py-12">
+      <div class="max-w-6xl mx-auto px-4">
+        <h2 class="text-2xl font-semibold">Региональные отделения</h2>
+        <p class="text-gray-600 mt-2">Информация о развитии партийных ячеек, анонсы местных встреч и инициатив.</p>
+
+        <div class="mt-6 grid sm:grid-cols-2 md:grid-cols-4 gap-4">
+          <div class="bg-gray-50 rounded-lg p-4 text-center">
+            <div class="font-semibold">Москва</div>
+            <div class="text-sm text-gray-500">Мероприятий: 12</div>
+            <a class="mt-3 inline-block text-sm text-[--brand-blue]" href="#">Подробнее</a>
+          </div>
+          <div class="bg-gray-50 rounded-lg p-4 text-center">
+            <div class="font-semibold">Санкт-Петербург</div>
+            <div class="text-sm text-gray-500">Мероприятий: 8</div>
+            <a class="mt-3 inline-block text-sm text-[--brand-blue]" href="#">Подробнее</a>
+          </div>
+          <div class="bg-gray-50 rounded-lg p-4 text-center">
+            <div class="font-semibold">Новосибирск</div>
+            <div class="text-sm text-gray-500">Мероприятий: 4</div>
+            <a class="mt-3 inline-block text-sm text-[--brand-blue]" href="#">Подробнее</a>
+          </div>
+          <div class="bg-gray-50 rounded-lg p-4 text-center">
+            <div class="font-semibold">Казань</div>
+            <div class="text-sm text-gray-500">Мероприятий: 6</div>
+            <a class="mt-3 inline-block text-sm text-[--brand-blue]" href="#">Подробнее</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Support -->
+    <section id="support" class="bg-[linear-gradient(90deg,var(--brand-blue),var(--brand-orange))] text-white py-12">
+      <div class="max-w-6xl mx-auto px-4 grid md:grid-cols-2 gap-6 items-center">
+        <div>
+          <h2 class="text-2xl font-semibold">Поддержать партию</h2>
+          <p class="mt-2 text-white/90">Формы для волонтерства, донатов и подписки на новости. Прозрачность использования средств и отчетность — в приоритете.</p>
+
+          <ul class="mt-4 text-white/90 space-y-2 text-sm">
+            <li>Волонтерство — регистрация и обучение</li>
+            <li>Донат — разовые и регулярные платежи</li>
+            <li>Подписка — рассылка новостей и аналитики</li>
+          </ul>
+        </div>
+
+        <div class="bg-white p-6 rounded-lg text-gray-900 shadow">
+          <h3 class="font-semibold">Присоединиться</h3>
+          <form id="join-form" class="mt-4 space-y-3">
+            <input class="w-full px-3 py-2 border rounded" placeholder="ФИО" name="name" required/>
+            <input class="w-full px-3 py-2 border rounded" placeholder="Email" type="email" name="email" required/>
+            <select class="w-full px-3 py-2 border rounded" name="type">
+              <option value="volunteer">Волонтер</option>
+              <option value="donate">Пожертвование</option>
+              <option value="subscribe">Подписка</option>
+            </select>
+            <div class="flex gap-2">
+              <button type="submit" class="px-4 py-2 bg-[--brand-blue] text-white rounded">Отправить</button>
+              <button type="reset" class="px-4 py-2 border rounded">Очистить</button>
+            </div>
+          </form>
+          <div id="join-thanks" class="mt-3 text-sm text-gray-700 hidden">Спасибо! Мы свяжемся с вами.</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-white">
+    <div class="max-w-6xl mx-auto px-4 py-8 flex flex-col md:flex-row justify-between gap-6">
+      <div>
+        <div class="font-semibold">Вектор будущего</div>
+        <div class="text-sm text-gray-500 mt-2">© 2025 Все права защищены</div>
+      </div>
+
+      <div class="flex gap-6 text-sm text-gray-600">
+        <a href="#">Политика конфиденциальности</a>
+        <a href="#">Контакты</a>
+        <a href="#">Карта сайта</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile menu toggle
+    document.getElementById('mobile-toggle').addEventListener('click', function(){
+      const menu = document.getElementById('mobile-menu');
+      menu.classList.toggle('hidden');
+    });
+
+    // Program tabs content data
+    const programData = {
+      innovation: {
+        title: 'Инновации',
+        items: [
+          'Поддержка стартапов и технопарков',
+          'Гранты на R&D и научно-образовательные проекты',
+          'Цифровая трансформация госуслуг'
+        ]
+      },
+      social: {
+        title: 'Социальная сфера',
+        items: [
+          'Доступное образование и переподготовка',
+          'Поддержка семей и пенсионная стабильность',
+          'Развитие здравоохранения и профилактики'
+        ]
+      },
+      digital: {
+        title: 'Цифровизация',
+        items: [
+          'Открытые данные и прозрачность решений',
+          'Кибербезопасность и приватность',
+          'Цифровая грамотность населения'
+        ]
+      },
+      regions: {
+        title: 'Региональное развитие',
+        items: [
+          'Поддержка местных инициатив и инфраструктуры',
+          'Финансовые механизмы для муниципалитетов',
+          'Обучение и вовлечение волонтеров'
+        ]
+      }
+    };
+
+    // initialize program tab
+    function setProgramTab(key){
+      const content = document.getElementById('program-content');
+      const data = programData[key];
+      content.innerHTML = '<h3 class=\"font-semibold text-lg\">' + data.title + '</h3>';
+      const ul = document.createElement('ul');
+      ul.className = 'mt-4 list-disc list-inside text-gray-700 space-y-2';
+      data.items.forEach(it => {
+        const li = document.createElement('li');
+        li.textContent = it;
+        ul.appendChild(li);
+      });
+      content.appendChild(ul);
+    }
+    // attach events to program tabs
+    document.querySelectorAll('#program-tabs button').forEach(btn => {
+      btn.addEventListener('click', function(){
+        document.querySelectorAll('#program-tabs button').forEach(b => b.classList.remove('bg-[--brand-blue]', 'text-white'));
+        this.classList.add('bg-[--brand-blue]', 'text-white');
+        setProgramTab(this.dataset.tab);
+      });
+    });
+    // default
+    setProgramTab('innovation');
+
+    // Poll interactions (simple front-end mock)
+    let selectedPoll = null;
+    document.querySelectorAll('.poll-option').forEach(opt => {
+      opt.addEventListener('click', function(){
+        document.querySelectorAll('.poll-option').forEach(o => o.classList.remove('bg-blue-50'));
+        this.classList.add('bg-blue-50');
+        selectedPoll = this.dataset.value;
+      });
+    });
+    document.getElementById('poll-submit').addEventListener('click', function(){
+      if(!selectedPoll) {
+        alert('Пожалуйста, выберите вариант.');
+        return;
+      }
+      // mock submission
+      document.getElementById('poll-thanks').classList.remove('hidden');
+      // disable options
+      document.querySelectorAll('.poll-option').forEach(o => o.disabled = true);
+      this.disabled = true;
+    });
+    document.getElementById('poll-clear').addEventListener('click', function(){
+      selectedPoll = null;
+      document.querySelectorAll('.poll-option').forEach(o => o.classList.remove('bg-blue-50'));
+    });
+
+    // Join form submit mock
+    document.getElementById('join-form').addEventListener('submit', function(e){
+      e.preventDefault();
+      document.getElementById('join-thanks').classList.remove('hidden');
+      this.reset();
+    });
+  </script>
+</body>
+</html>
